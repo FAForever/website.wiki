@@ -1,5 +1,14 @@
 # Setting up Webstorm Live-Dev-Server
 
+## Prerequisites
+
+- The Latest LTS Version of Node.js which you can find [here](https://nodejs.org/en)
+
+- WebStorm is free for 30 days but then does require a licence. If you are a student you can apply for a student licence which is free. The download for WebStorm is [here](https://www.jetbrains.com/webstorm/download/#section=windows)
+
+
+## Setup Guide
+
 1 - Open up Webstorm and click `Open from VCS` in the top right-hand side
 
 ![Imgur](https://imgur.com/cCEOMJO.png)
