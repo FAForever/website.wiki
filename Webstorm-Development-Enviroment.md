@@ -25,7 +25,7 @@
 
 ![Imgur](https://imgur.com/8AZR8l0.png)
 
-5 - Once the repository is cloned you should see an overview with various instruction, as shown in the image below.
+5 - Once the repository is cloned you should see an overview with various instructions, as shown in the image below.
 
 ![Imgur](https://imgur.com/aKcDbLc.png)
 
@@ -59,7 +59,7 @@ This file holds all the timing and links for APIs
 
 ![Imgur](https://imgur.com/zbyGnYo.png)
 
-11 - When you run the command it will look like nothing has happened and will just go to the next line in the terminal. What has jsut happend is that we have jsut coppied over all the settings for the APIs were uing to the default file. Otherwise if we dont do this you will get a 403 erro with the APIs requestion too often.
+11 - When you run the command it will look like nothing has happened and will just go to the next line in the terminal. What has just happened is that we have just copied over all the settings for the APIs that were used to the default file. Otherwise, if we don't do this you will get a 403 error with the APIs requesting too often.
 
 ![Imgur](https://imgur.com/o9tJ8FV.png)
 
@@ -67,7 +67,7 @@ This file holds all the timing and links for APIs
 
 ![Imgur](https://imgur.com/hXNZr84.png)
 
-13 - You should now be in the following Configuration pannel. Now click the `+` in the top left of the panel.
+13 - You should now be in the following Configuration panel. Now click the `+` in the top left of the panel.
 
 ![Imgur](https://imgur.com/1rPwgg4.png)
 
@@ -83,7 +83,7 @@ This file holds all the timing and links for APIs
 
 ![Imgur](https://imgur.com/0Guco75.png)
 
-17 - Once you have hit play, you should start to get some information like this in the log this is fine just means we don't have access to the development API to get the information it's after.
+17 - Once you have hit play, you should start to get some information like this in the log this is fine just means we don't have access to the developer API to get the information it's after.
 
 ![Imgur](https://imgur.com/vZ3Ec01.png)
 
