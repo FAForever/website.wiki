@@ -1,5 +1,3 @@
-# Setting up Webstorm Live-Dev-Server
-
 ## Prerequisites
 
 - The Latest LTS Version of Node.js which you can find [here](https://nodejs.org/en)
